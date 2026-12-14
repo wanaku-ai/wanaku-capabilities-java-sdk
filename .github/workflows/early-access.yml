@@ -12,6 +12,7 @@ on:
 
 jobs:
   publish-snapshot:
+    environment: release
     name: Publish Snapshot
     runs-on: ubuntu-latest
 
